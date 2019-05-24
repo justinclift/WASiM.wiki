@@ -6,3 +6,8 @@ Reference info for new developers:
 
 * http://dwarfstd.org/doc/Debugging%20using%20DWARF-2012.pdf
 * https://eli.thegreenplace.net/2011/02/07/how-debuggers-work-part-3-debugging-information
+
+### Go
+
+* https://godoc.org/debug/dwarf
+* https://github.com/go-delve/delve/tree/master/pkg/dwarf/op ([docs](https://godoc.org/github.com/go-delve/delve/pkg/dwarf/op)) - Partial interpreter for DWARF
