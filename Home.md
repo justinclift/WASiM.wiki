@@ -6,6 +6,7 @@ Reference info for new developers:
 
 * http://dwarfstd.org/doc/Debugging%20using%20DWARF-2012.pdf
 * https://eli.thegreenplace.net/2011/02/07/how-debuggers-work-part-3-debugging-information
+* https://yurydelendik.github.io/webassembly-dwarf ([source](https://github.com/yurydelendik/webassembly-dwarf))
 
 ### Go
 
