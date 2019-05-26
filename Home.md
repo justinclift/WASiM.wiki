@@ -17,4 +17,5 @@ Reference info for new developers:
 
 ### Debuggers
 
-* https://groups.google.com/d/msg/delve-dev/ZKVRn9NKwX8/Wj3Ha-mGAwAJ 
+* https://groups.google.com/d/msg/delve-dev/ZKVRn9NKwX8/Wj3Ha-mGAwAJ
+* [GopherCon UK 2018: Liz Rice - Debuggers From Scratch](https://www.youtube.com/watch?v=ZrpkrMKYvqQ)
