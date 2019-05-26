@@ -14,3 +14,7 @@ Reference info for new developers:
 
 * https://godoc.org/debug/dwarf
 * https://github.com/go-delve/delve/tree/master/pkg/dwarf/op ([docs](https://godoc.org/github.com/go-delve/delve/pkg/dwarf/op)) - Partial interpreter for DWARF
+
+### Debuggers
+
+* https://groups.google.com/d/msg/delve-dev/ZKVRn9NKwX8/Wj3Ha-mGAwAJ 
