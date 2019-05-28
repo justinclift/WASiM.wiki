@@ -23,4 +23,5 @@ Reference info for new developers:
 
 ### Interesting future reading
 
+* https://medium.com/free-code-camp/how-i-investigated-memory-leaks-in-go-using-pprof-on-a-large-codebase-4bec4325e192
 * https://www.fastly.com/blog/hijacking-control-flow-webassembly
