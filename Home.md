@@ -9,6 +9,7 @@ Reference info for new developers:
 * https://yurydelendik.github.io/webassembly-dwarf ([source](https://github.com/yurydelendik/webassembly-dwarf))
 * http://llvm.org/docs/CommandGuide/llvm-dwarfdump.html - Command line util for reading dwarf info
   * Works with the wasm files created by TinyGo. :smile:
+* https://blog.tartanllama.xyz/writing-a-linux-debugger-elf-dwarf/
 
 ### Go
 
